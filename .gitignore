@@ -1,0 +1,4 @@
+.venv/
+train.csv
+train1.csv
+results/
